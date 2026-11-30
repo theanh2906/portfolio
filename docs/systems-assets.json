@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "generatedWith": "OpenAI built-in image_gen",
+  "reference": {
+    "description": "User-selected concept 1, Light Systems Studio: off-white engineering portfolio with emerald glass, black anodized aluminum and brushed silver modular objects.",
+    "artifact": "exec-1f6f49b1-2cb1-4ff5-8427-6cb845515fb1.png",
+    "role": "Style reference only"
+  },
+  "createdOn": "2026-10-15",
+  "notes": [
+    "Generated illustrations are conceptual product art, not actual application screenshots or interface claims.",
+    "Original generated PNGs are retained in the local Codex generated-images archive. Only portable artifact filenames are recorded here.",
+    "Pillow was used only for downscaling and WebP format optimization."
+  ],
+  "assets": [
+    {
+      "path": "public/images/systems/brushed-metal.webp",
+      "dimensions": [
+        768,
+        768
+      ],
+      "mode": "RGB",
+      "usage": "Three.js base-color texture, subtle horizontal brushed aluminum",
+      "sourceArtifact": "exec-7ce64f0a-7b81-46be-8574-27fec5ad93a4.png",
+      "transparentBackground": false,
+      "optimization": {
+        "format": "WebP",
+        "quality": 85,
+        "method": 6
+      },
+      "prompt": "Use case: stylized-concept\nAsset type: seamless square base-color texture for a Three.js material\nPrimary request: flat overhead close-up texture of fine horizontal brushed silver aluminum metal filling every pixel.\nStyle/medium: photorealistic physically based material albedo map, finely detailed subtle parallel machining grain, premium satin silver.\nComposition/framing: orthographic perpendicular view, no objects, no panel edges, no holes, uniform fine scale grain running horizontally left to right.\nLighting: neutral soft completely even diffuse lighting, no studio reflection, no glare, no highlight, no shadow, no gradient, no vignette.\nColor palette: neutral soft silver gray, subtle low contrast fine grain.\nConstraints: seamless matching opposite edges for repeat, no scratches deeper than fine brushed grain, no text, no symbols, no watermark. Texture fills the square edge to edge."
+    },
+    {
+      "path": "public/images/systems/productcrew.webp",
+      "dimensions": [
+        1200,
+        800
+      ],
+      "mode": "RGBA",
+      "usage": "Conceptual ProductCrew feature illustration with real transparent alpha",
+      "sourceArtifact": "exec-e17a85eb-3094-450f-9604-455931a8adb8.png",
+      "transparentBackground": true,
+      "alphaVerification": "Original has alpha range 0 to 254; optimized WebP verified RGBA, transparent corners. Near-opaque foreground preserved without changing artwork.",
+      "optimization": {
+        "format": "WebP",
+        "quality": 88,
+        "method": 5,
+        "preserveAlpha": true
+      },
+      "prompt": "Use case: stylized-concept\nAsset type: premium software project illustration for a minimalist engineering portfolio, isolated transparent PNG\nInput images: Image 1 is STYLE REFERENCE ONLY, specifically the exploded emerald-glass, near-black metal and brushed silver modular product assembly in its bottom-right feature illustration. Do not reproduce any website, text, logo or interface.\nPrimary request: a beautiful cinematic floating exploded modular assembly that suggests a carefully built software product: four separated upright rounded rectangular thin layers in a precise engineering alignment, with elegant emerald translucent glass outer plates, near-black anodized aluminum inner layer, satin brushed silver back plate, and two refined small glass spacers. Designed like a premium industrial product exploded view with real surface details, sculpted rounded corners, restrained material contrast, slight green edge refractions and polished precision.\nComposition/framing: wide landscape 3:2 image, complete object group entirely visible with 12 percent empty margin on every side. Three-quarter elevated front view. One large translucent green panel at front left; two slimmer graphite panels behind it; beautiful brushed silver back panel to right, each separated slightly along a common depth axis. No floor or stand.\nStyle/medium: photorealistic physically based studio 3D render, high-end product design editorial, substantial three-dimensional thickness and milled chamfers, subtle natural material variation. Refined realistic surfaces rather than toy or plastic shapes.\nLighting/mood: bright soft off-white studio illumination, soft silver reflections, elegant calm engineering craftsmanship. A very faint soft ambient shadow may be translucent beneath floating objects.\nConstraints: genuine transparent alpha background, no solid off-white floor, no typography, no labels, no text or logo, no fabricated screenshot, no UI panels or controls, no watermark, no human, no wires, no abstract cubes, no simple placeholder boxes. Preserve the premium product studio material language of reference, not the web layout."
+    },
+    {
+      "path": "public/images/systems/architecture-poster.webp",
+      "dimensions": [
+        662,
+        592
+      ],
+      "mode": "RGB",
+      "usage": "Static fallback captured from the actual neutral Three.js scene; interface labels and controls hidden during capture",
+      "sourceArtifact": "resources/qa/systems/architecture-clean.png",
+      "generatedWith": "Playwright Chromium local implementation capture",
+      "optimization": {
+        "format": "WebP",
+        "quality": 90,
+        "method": 6
+      }
+    }
+  ]
+}

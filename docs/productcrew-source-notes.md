@@ -21,3 +21,7 @@ The work-board image is a WebP conversion of the existing `design-qa-activity-co
 - Responsive CSS uses three capability columns on wide screens and a single column at 1000px and below; screenshot preserves its aspect ratio and opens full-size in a new tab.
 - Visual and interaction verification remains pending: Chrome was unavailable and the in-app browser failed to attach, including reconnection to its existing tab. No new desktop/mobile screenshot checks are claimed.
 - Preview: `http://127.0.0.1:5174/#projects`. The user reviewed and approved the preview before requesting a push. Automated desktop/mobile visual verification remains pending as noted above.
+
+## Portfolio Verification Update - 2026-10-15
+
+The October portfolio redesign subsequently verified this section in desktop and mobile Chromium, including image loading, the full-size image link destination and the case-study disclosure. See `../design-qa.md` for current browser evidence. The pending visual checks above describe the original 2026-09-08 update. This does not revalidate the separate ProductCrew runtime, its current source tree or release status.

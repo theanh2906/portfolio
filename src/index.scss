@@ -5,35 +5,33 @@
   font-weight: 100 900;
   font-display: swap;
 }
-
 :root {
   font-family: 'Inter', Arial, sans-serif;
-  color: #202321;
-  background: #fff;
+  color: #101722;
+  background: #fdfdfb;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  --green: #007d55;
-  --green-hover: #006344;
-  --ink: #202321;
-  --muted: #616762;
-  --line: #e4e8e5;
-  --coral: #bd4635;
+  --paper: #fdfdfb;
+  --ink: #101722;
+  --muted: #626c79;
+  --accent: #006e57;
+  --accent-hover: #005441;
+  --line: #e0e5e5;
 }
-
-* { box-sizing: border-box; letter-spacing: 0; }
-html { scroll-behavior: smooth; scroll-padding-top: 32px; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 116px; }
 body { margin: 0; min-width: 0; font-size: 15px; line-height: 1.65; }
 button, input, textarea { font: inherit; }
 a { color: inherit; text-decoration: none; }
-button, summary, a { -webkit-tap-highlight-color: transparent; }
 button { cursor: pointer; }
-button, a, summary { touch-action: manipulation; }
-button:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px solid #007d55; outline-offset: 4px; }
-::selection { background: #d7ede3; color: #163d2e; }
+button, summary, a { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+button:focus-visible, a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+::selection { background: #cee9de; color: #143d30; }
 h1, h2, h3, h4, p, figure { margin: 0; }
 svg { flex-shrink: 0; }
+img { max-width: 100%; }
 [hidden] { display: none !important; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

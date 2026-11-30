@@ -1,0 +1,55 @@
+{
+  "mode": "Built-in image_gen",
+  "reference": "Selected third concept: warm Engineerâ€™s Workshop, generated 2026-10-15.",
+  "outputs": [
+    {
+      "file": "productcrew.webp",
+      "source": "exec-45f34072-f33c-46eb-8536-2f1aba30438c.png",
+      "prompt": "Use case: stylized-concept\nAsset type: small portfolio project illustration, one individual asset\nPrimary request: a tactile high-end 3D product still life of a small plain graphite cube and a single small olive-green leafy plant beside it, suited to an engineer's warm study.\nInput images: Image 1 is style and material reference only. Match its warm restrained 3D object rendering and warm parchment ground; do not render the website or any interface.\nScene/backdrop: seamless warm parchment cream #f3efe6 background and floor, with soft ambient contact shadows, no horizon line.\nSubject: one squat dark graphite architectural cube with subtly beveled edges and a very small simple olive-green inset accent on its front, NO symbol or recognizable logo; one small leafy plant peeking behind left.\nStyle/medium: physically based tactile 3D rendering, soft material detail, premium editorial still-life, realistic matte surfaces.\nComposition/framing: square canvas, subject occupies middle 65 percent of width and lower 65 percent of height, viewed from slightly above at three-quarter perspective; generous clean cream breathing room around every edge for image contain.\nLighting/mood: soft late afternoon light from upper left, warm shadows.\nMaterials/textures: graphite stone-like matte cube, softly detailed olive leaves.\nConstraints: no text, no labels, no logos, no watermark, no collage, no split panels, no UI, no desk, no human. Only one cube and one plant."
+    },
+    {
+      "file": "system-monitor.webp",
+      "source": "exec-bd4581f9-7776-499c-ae11-12b7e867baba.png",
+      "prompt": "Use case: stylized-concept\nAsset type: one individual illustration thumbnail for a software engineer portfolio\nPrimary request: a premium tactile 3D still life of three stacked miniature graphite servers, small warm green LED dots and one discreet leafy olive sprig behind them.\nInput images: Image 1 is style/material reference only. Match the warm realistic miniature 3D objects seen in its bottom selected work thumbnails. Do not draw the reference website.\nScene/backdrop: seamless warm parchment cream #f3efe6 floor and background with natural soft contact shadows and no visible horizon.\nSubject: three small charcoal graphite server boxes stacked neatly, slightly rounded bevels, two slim horizontal slots on each front and tiny warm green LED dots; a small green plant sprig behind left.\nStyle/medium: realistic physically based 3D rendering, tactile miniature, editorial product still life.\nComposition/framing: square canvas, three-quarter view from slightly above; entire small still-life centered, occupies 65 percent width with generous cream margins.\nLighting/mood: soft warm afternoon light from upper left, calm artisan workshop.\nMaterials/textures: dark matte metal servers, subtle grain, organic green leaves.\nConstraints: no labels, no text, no logos, no watermark, no UI, no collage, no room or desk. Only stacked servers and tiny plant."
+    },
+    {
+      "file": "trip-planner.webp",
+      "source": "exec-2cbad04d-4eaf-4166-8a5b-759837a8ddf3.png",
+      "prompt": "Use case: stylized-concept\nAsset type: one individual illustration thumbnail for a software engineer portfolio\nPrimary request: a tactile premium 3D still life of a small decorative desk globe and a closed brown leather notebook standing beside it, with a few tiny olive green leaves behind.\nInput images: Image 1 is a style and material reference only, specifically the warm still-life object illustrations in the selected work strip. Do not draw the website or any interface.\nScene/backdrop: seamless warm parchment cream #f3efe6 ground and backdrop, soft contact shadows, no visible horizon.\nSubject: small globe in muted dusty sage green oceans and natural tan land shapes on a short warm wooden base, beside a simple closed chocolate brown leather notebook with a discreet elastic band and no title. One small olive sprig behind left.\nStyle/medium: photorealistic physically based 3D miniature still life, tactile, editorial artisan quality.\nComposition/framing: square canvas, entire still-life centered with 65 percent width occupied, seen slightly from above at three quarter perspective; generous clean cream margin around all edges.\nLighting/mood: soft warm afternoon light from upper left.\nMaterials/textures: matte vintage desk globe, smooth brown leather, natural wood.\nConstraints: no text, no labels, no logos, no letters, no watermark, no UI, no collage, no desk or room; globe has decorative geography only, no readable country labels."
+    },
+    {
+      "file": "wood-grain.webp",
+      "source": "exec-13d9e3d9-4544-4a5a-a86c-90a7a4466d7e.png",
+      "prompt": "Use case: stylized-concept\nAsset type: seamless square wood texture image for a Three.js desk material\nPrimary request: close-up overhead flat texture of warm honey medium oak wood, natural fine continuous grain lines running horizontally left to right, subtle artisan desk finish.\nScene/backdrop: wood fills every pixel, evenly lit.\nStyle/medium: photorealistic physically based base color texture, clean high detail.\nComposition/framing: orthographic straight overhead, no perspective, no objects, no edges of the wooden panel, grain scale fairly fine and natural.\nLighting/mood: flat diffuse neutral illumination, no cast shadows, no directional gradient, warm brown oak palette.\nConstraints: seamless repeating texture with matching opposite edges; no seams, planks, gaps, text, watermark, objects, knots larger than 5 percent canvas, no dark vignette. A single clean oak surface for use as a repeating material map."
+    },
+    {
+      "file": "woven-rug.webp",
+      "source": "exec-8d508a15-0aae-4e93-b6c3-2eead24e77d9.png",
+      "prompt": "Use case: stylized-concept\nAsset type: seamless square woven rug texture image for a Three.js floor material\nPrimary request: close-up overhead flat texture of a natural oatmeal jute rug, tightly woven natural fibers, small simple repeating basketweave, warm cream and soft tan.\nScene/backdrop: woven rug fills every pixel, evenly lit.\nStyle/medium: photorealistic base color texture, clean fine tactile detail.\nComposition/framing: orthographic directly overhead, no perspective, no objects, no rug edges; small repeating weave filling entire frame.\nLighting/mood: flat diffuse illumination, no cast shadows, no directional gradient; warm natural oatmeal beige.\nConstraints: seamless repeating texture with matching opposite edges; no fringe, border, pattern, seams, labels, text, watermark, objects, vignette. Only fine simple woven fibers for a warm desk scene area rug."
+    }
+  ],
+  "alphaEdits": [
+    {
+      "file": "productcrew.webp",
+      "source": "exec-de0d994e-8327-470b-be3d-f545f4735cf6.png",
+      "prompt": "Use case: background-extraction\nAsset type: transparent portfolio project thumbnail\nInput image: Image 1 is the exact EDIT TARGET.\nPrimary request: remove ONLY the cream background and cream floor from this existing image, output the graphite cube and olive plant as a clean cutout on genuine transparent alpha background. Preserve the exact objects, their arrangement, dimensions, perspective, warm materials, colors, every visible detail, lighting, shape and framing unchanged. Preserve a very faint natural soft contact shadow beneath objects using translucent alpha. All empty canvas around and between the objects must be fully transparent.\nConstraints: no new objects, no typography, no logos, no change of object design, no cream solid backdrop, no gray backdrop, no checkerboard pixels baked into image, no frame, no border. This is an exact background-removal edit, not a redesign. Keep the same square canvas and scale of the subject. Background must be real transparency in the image alpha channel."
+    },
+    {
+      "file": "system-monitor.webp",
+      "source": "exec-1ea13161-2f66-4053-84b1-7778b17aeebb.png",
+      "prompt": "Use case: background-extraction\nAsset type: transparent portfolio project thumbnail\nInput image: Image 1 is the exact EDIT TARGET.\nPrimary request: remove ONLY the cream background and cream floor from this existing image, output the three stacked graphite servers with green LEDs and olive plant as a clean cutout on genuine transparent alpha background. Preserve the exact objects, their arrangement, dimensions, perspective, warm materials, colors, every visible detail, lighting, shape and framing unchanged. Preserve a very faint natural soft contact shadow beneath objects using translucent alpha. All empty canvas around and between the objects must be fully transparent.\nConstraints: no new objects, no typography, no logos, no change of object design, no cream solid backdrop, no gray backdrop, no checkerboard pixels baked into image, no frame, no border. This is an exact background-removal edit, not a redesign. Keep the same square canvas and scale of the subject. Background must be real transparency in the image alpha channel."
+    },
+    {
+      "file": "trip-planner.webp",
+      "source": "exec-48c0f688-fd58-40bc-988b-a8268afc9dd8.png",
+      "prompt": "Use case: background-extraction\nAsset type: transparent portfolio project thumbnail\nInput image: Image 1 is the exact EDIT TARGET.\nPrimary request: remove ONLY the cream background and cream floor from this existing image, output the sage-and-tan globe, wooden base, brown leather notebook and olive sprig as a clean cutout on genuine transparent alpha background. Preserve the exact objects, their arrangement, dimensions, perspective, warm materials, colors, every visible detail, lighting, shape and framing unchanged. Preserve a very faint natural soft contact shadow beneath objects using translucent alpha. All empty canvas around and between the objects must be fully transparent.\nConstraints: no new objects, no typography, no logos, no change of object design, no cream solid backdrop, no gray backdrop, no checkerboard pixels baked into image, no frame, no border. This is an exact background-removal edit, not a redesign. Keep the same square canvas and scale of the subject. Background must be real transparency in the image alpha channel."
+    }
+  ],
+  "optimization": "Pillow 768x768 WebP. Alpha edits RGBA quality 88 method 6; no art edits. Original cream outputs retained.",
+  "outputDirectory": "public/images/workshop",
+  "poster": {
+    "file": "desk-poster.webp",
+    "source": "Clean screenshot of the implemented Three.js scene with HTML overlays hidden; optimized as WebP.",
+    "capture": "resources/qa/workshop/desk-clean.png"
+  }
+}

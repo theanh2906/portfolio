@@ -71,13 +71,22 @@ export const experiences = [
 
 export const projects = [
   {
-    name: 'System Monitor',
-    description: 'A distributed monitoring platform for system health and Kafka service availability, with live updates through Server-Sent Events.',
-    stack: 'Spring Boot / Kafka Streams / NestJS / SSE',
-    details: 'Designed and deployed on self-hosted infrastructure with real-time event processing through Kafka Streams. Containerized services using Docker Compose, implemented Jenkins CI/CD pipelines and integrated Azure Key Vault, Firebase Authentication and Azure Functions.',
-    image: '/images/system-monitor.webp', imageAlt: 'Conceptual illustration of connected server nodes and system telemetry', illustration: true, url: '',
+    id: 'micro-agent-hub',
+    number: '02',
+    featured: true,
+    name: 'Multi-Agent Hub',
+    description: 'A zero-binary Streamable HTTP MCP control plane for cross-session AI agent messaging, task delegation and remote control.',
+    stack: 'Go / Streamable HTTP MCP / SQLite WAL / SSE / CLI & TUI / Docker',
+    details: '',
+    image: '/images/micro-agent-hub.webp',
+    imageAlt: 'Multi-Agent Hub web console showing registered AI agents, live session status and inbox routing',
+    illustration: false,
+    url: 'https://mah.bennasolutions.com',
   },
   {
+    id: 'ai-trip-planner',
+    number: '03',
+    featured: false,
     name: 'AI Trip Planner', description: 'An AI-powered travel planning application built with React and the Gemini API.',
     stack: 'React / Gemini API / Docker / Nginx',
     details: 'Built and deployed with Docker and Nginx, with deployments automated through Jenkins pipelines and Git webhooks. Published through Cloudflare Tunnel.',
